@@ -24,19 +24,24 @@ Now that you are inside the UI folder, you can run `npm install` to install the 
 
 That's it! You have successfully cloned or forked a repository and run `npm install` under the UI folder to get the dependencies. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running the UI application. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
 
-# The layout of your directory structure. 
+# The directory structure. 
 What do the various directories (folders) contain, and where to find source files, tests, documentation, data files, etc.
 The project follows the following directory structure:
 
-.github: This directory contains files related to GitHub configuration, such as issue templates and code owners.
+### .github 
+This directory contains files related to GitHub configuration, such as issue templates and code owners.
 
-backend: This directory contains backend code or server-side logic, if applicable.
+### backend
+This directory contains backend code or server-side logic, if applicable.
 
-docs: This directory contains documentation-related files, including assets, organization markdown (ORG.md) file, and pull request template (pull_request_template.md).
+### docs
+This directory contains documentation-related files, including assets, organization markdown (ORG.md) file, and pull request template (pull_request_template.md).
 
-reports: This directory contains weekly reports or other types of reports related to the project, if applicable.
+### reports 
+This directory contains weekly reports or other types of reports related to the project, if applicable.
 
-UI: This directory contains the UI (User Interface) code, including frontend components, assets, and hooks. The UI code is organized into subdirectories as follows:
+### UI
+This directory contains the UI (User Interface) code, including frontend components, assets, and hooks. The UI code is organized into subdirectories as follows:
 
 * /public: This directory contains public assets, such as images, icons, etc.
 * /src: This directory contains the source code for the UI components, hooks, and other related files.
@@ -44,7 +49,8 @@ UI: This directory contains the UI (User Interface) code, including frontend com
 * /components: This directory contains UI components, such as React components, Vue components, etc.
 * /hooks: This directory contains custom hooks used in the UI code.
 
-README.md: The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
+### README.md 
+The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
 
 # How to build the software. 
 Provide clear instructions for how to use your project’s build system to build all system components.
