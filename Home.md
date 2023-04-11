@@ -1,3 +1,11 @@
-Welcome to the PathKit wiki!
+Welcome to the PathKit Wiki!
 
-PathKit was created by a team of University of Washington students who wanted to make their gaming sessions a little more fun and accessible. This Wiki contains information about project development, goals, and how to use PathKit to make your GM experience better.
+PathKit is a project created by a team of University of Washington students with the aim of making gaming sessions more enjoyable and accessible. This wiki serves as a comprehensive resource for developers and users alike, providing information about project development, goals, and instructions on how to use PathKit to enhance your GM (Game Master) experience.
+
+Developer Guidelines for Contributors
+If you're interested in contributing to the development of PathKit, this section provides guidelines for developers. Here, you'll find information on how to get involved, contribute code, report issues, and collaborate with other contributors. This section is designed to help developers understand the development process, coding standards, and best practices for contributing to the project.
+
+User Manual for Downloading and Using the Software
+For users who want to download and use PathKit, this section provides a comprehensive user manual. It includes step-by-step instructions on how to download, install, and set up PathKit on your system. Additionally, you'll find detailed information on how to use PathKit features, customize settings, and troubleshoot common issues. The user manual is designed to provide a user-friendly guide to help users make the most out of PathKit and enhance their GM experience.
+
+Whether you're a developer looking to contribute to PathKit or a user interested in downloading and using the software, this wiki has you covered. We hope that the information provided in the developer guidelines and user manual will assist you in understanding and utilizing PathKit to its fullest potential. Thank you for choosing PathKit, and we appreciate your support in making gaming sessions more enjoyable and accessible!
