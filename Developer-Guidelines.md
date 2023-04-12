@@ -50,6 +50,7 @@ This directory contains the UI (User Interface) code, including frontend compone
 * /components/center: This directory contains UI components that only exist in the center column
 * /components/header: This directory contains UI components that only exist in the column headers
 * /components/left: This directory contains UI components that only exist in the left-hand column
+* /components/menu: This directory contains UI components that only exist in the pop-up menu
 * /components/right: This directory contains UI components that only exist in the right-hand column
 * /hooks: This directory contains custom hooks used in the UI code.
 
