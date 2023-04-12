@@ -18,7 +18,7 @@ Once you have cloned or forked the repository, navigate to the UI folder where t
 Now that you are inside the UI folder, you can run `npm install` to install the dependencies required for the UI code. Here's how you can do it:
 
 1. In the CLI or terminal window, make sure you are in the UI folder of the cloned or forked repository.
-2. Run the `npm install` command to install the dependencies listed in the `package.json` file of the UI code. This command will download and install the required dependencies from the npm registry.
+2. Run the `npm install` command to install the dependencies listed in the `package.json` file of the UI code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH.
 3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
 4. Once the installation is finished, you should see a node_modules folder created in the UI folder, containing the installed dependencies.
 
