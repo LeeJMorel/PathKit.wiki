@@ -47,6 +47,10 @@ This directory contains the UI (User Interface) code, including frontend compone
 * /src: This directory contains the source code for the UI components, hooks, and other related files.
 * /assets: This directory contains assets specific to the UI, such as CSS files, images, etc.
 * /components: This directory contains UI components, such as React components, Vue components, etc.
+* /components/center: This directory contains UI components that only exist in the center column
+* /components/header: This directory contains UI components that only exist in the column headers
+* /components/left: This directory contains UI components that only exist in the left-hand column
+* /components/right: This directory contains UI components that only exist in the right-hand column
 * /hooks: This directory contains custom hooks used in the UI code.
 
 ### README.md 
