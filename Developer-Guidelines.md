@@ -22,7 +22,7 @@ Now that you are inside the UI folder, you can run `npm install` to install the 
 3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
 4. Once the installation is finished, you should see a node_modules folder created in the UI folder, containing the installed dependencies.
 
-That's it! You have successfully cloned or forked a repository and run `npm install` under the UI folder to get the dependencies. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running the UI application. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
+That's it! You have successfully cloned or forked a repository and run `npm install` under the UI folder to get the dependencies. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running the UI application. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements. If you would like to view your build environment, use `npm run build` to get started and `npm run preview` to view your clone of fork in your private browser.
 
 # The directory structure. 
 What do the various directories (folders) contain, and where to find source files, tests, documentation, data files, etc.
