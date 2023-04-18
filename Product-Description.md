@@ -53,6 +53,6 @@ PathKit is an all-in-one virtual GM Screen for the TTRPG Pathfinder 2e. Our proj
 ## External Feedback
 
 We will benefit from two main points of engagement:
--When the front-end is prototyped we should ask users to test it for us to ensure high quality UX design. Lee has several friends that GM Pathfinder games, and they have kindly offered their feedback when needed for this. Luke has a friend that also GMs Pathfinder games he can consult. This should be prior to Alpha release to avoid issues.
+- When the front-end is prototyped we should ask users to test it for us to ensure high quality UX design. Lee has several friends that GM Pathfinder games, and they have kindly offered their feedback when needed for this. Luke has a friend that also GMs Pathfinder games he can consult. This should be prior to Alpha release to avoid issues.
 
--When Beta-Release is finalized, we will want these same users to test the complete system by playing a one-shot short game with the product. (Perhaps the team will have to help by playing another round on Roll 20?)
+- When Beta-Release is finalized, we will want these same users to test the complete system by playing a one-shot short game with the product. (Perhaps the team will have to help by playing another round on Roll 20?)
