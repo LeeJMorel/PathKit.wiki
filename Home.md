@@ -14,7 +14,7 @@ This section provides information on the software architecture and design of Pat
 # [Team Info & Policies](https://github.com/LeeJMorel/PathKit/wiki/Team-info-&-policies)
 This section provides information about the PathKit development team, including team members, roles, and responsibilities. It also outlines the team's policies, such as code of conduct, contribution guidelines, and release processes. Additionally, it includes information about team meetings, communication channels, and collaboration tools used by the team.
 
-# User Manual for Downloading and Using the Software
+# [User Manual for Downloading and Using the Software](https://github.com/LeeJMorel/PathKit/wiki/User-Manual)
 For users who want to download and use PathKit, this section provides a comprehensive user manual. It includes step-by-step instructions on how to download, install, and set up PathKit on your system. Additionally, you'll find detailed information on how to use PathKit features, customize settings, and troubleshoot common issues. The user manual is designed to provide a user-friendly guide to help users make the most out of PathKit and enhance their GM experience.
 
 Whether you're a developer looking to contribute to PathKit or a user interested in downloading and using the software, this wiki has you covered. We hope that the information provided in the developer guidelines and user manual will assist you in understanding and utilizing PathKit to its fullest potential. Thank you for choosing PathKit, and we appreciate your support in making gaming sessions more enjoyable and accessible!
