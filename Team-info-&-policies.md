@@ -35,11 +35,3 @@
   - Any conflicts or disagreements should be resolved in a professional and constructive manner, with the team lead or manager mediating if necessary.
   - Important decisions or changes to the project should be documented in the Slack channel for reference and transparency.
 
-## Software Toolset
-
-- MVC architecture system with a React, Node.js, MariaDB Stack
-- React instance front-end: We chose React for its familiarity and flexibility to be used across different devices, such as laptops and tablets, simultaneously.
-- MariaDB: MariaDB is an excellent open source option with faster caching than standard MySQL, and it has become a built-in industry standard. It is also compatible with Dockerized instances and Tauri deployment.
-- Tauri: We may package everything in a Tauri instance for easy installation, or explore a wrapper for a packaged install depending on further research.
-- Node.js: Node.js is the standard way to communicate with servers when using React.
-- Unity: Unity is the all-in-one game engine that will allow for easy implementation and maintenance of the physics-based dice roller.
