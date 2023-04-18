@@ -11,7 +11,7 @@ This section provides a detailed description of PathKit, including its features,
 # [Software Architecture and Design](https://github.com/LeeJMorel/PathKit/wiki/Software-Architecture-and-Design)
 This section provides information on the software architecture and design of PathKit. It covers topics such as the overall structure of the application, the technologies used, and the design principles followed by the development team. It also includes documentation on the system's components, modules, and their interactions, providing insights into the inner workings of PathKit.
 
-# Team Info & Policies
+# [Team Info & Policies](https://github.com/LeeJMorel/PathKit/wiki/Team-info-&-policies)
 This section provides information about the PathKit development team, including team members, roles, and responsibilities. It also outlines the team's policies, such as code of conduct, contribution guidelines, and release processes. Additionally, it includes information about team meetings, communication channels, and collaboration tools used by the team.
 
 # User Manual for Downloading and Using the Software
