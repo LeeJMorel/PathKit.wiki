@@ -8,7 +8,7 @@ If you're interested in contributing to the development of PathKit, this section
 # [Product Description](https://github.com/LeeJMorel/PathKit/wiki/Product-Description)
 This section provides a detailed description of PathKit, including its features, functionality, and intended use. It includes information on how PathKit can enhance the GM experience in gaming sessions, and how it can be customized to suit different gaming systems and styles. This section also provides insights into the vision and goals of PathKit, and the roadmap for future development.
 
-# Software Architecture and Design
+# [Software Architecture and Design](https://github.com/LeeJMorel/PathKit/wiki/Software-Architecture-and-Design)
 This section provides information on the software architecture and design of PathKit. It covers topics such as the overall structure of the application, the technologies used, and the design principles followed by the development team. It also includes documentation on the system's components, modules, and their interactions, providing insights into the inner workings of PathKit.
 
 # Team Info & Policies
