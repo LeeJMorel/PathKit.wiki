@@ -46,12 +46,12 @@ This directory contains documentation-related files, including assets, organizat
 This directory contains the entire Application code, including frontend components, assets, Tauri executable wrapper, backend database, and store hooks. To access the UI (view) code navigate to the src folder. From here you will see the main instance of our application, App.tsx. You will also see these folders
 
 * /assets: This directory contains assets specific to the UI, such as CSS files, images, etc.
-* /components: This directory contains UI components, such as React components, Vue components, etc.
-* /components/sheets: This directory contains UI components that only exist in the center column, known as Sheets
-* /components/views: This directory contains UI components that make up each column view, to then fill with the appropriate components such as cards, sheets, or modules.
-* /components/cards: This directory contains UI components that only exist in the left-hand column, known as Cards
-* /components/menus: This directory contains UI components that only exist in the pop-up menu
-* /components/modules: This directory contains UI components that only exist in the right-hand column, known as Modules
+* /components: This directory contains UI components that make up our application.
+  * /sheets: This directory contains UI components that only exist in the center column, known as Sheets
+  * /views: This directory contains UI components that make up each column view, to then fill with the appropriate components such as cards, sheets, or modules.
+  * /cards: This directory contains UI components that only exist in the left-hand column, known as Cards
+  * /menus: This directory contains UI components that only exist in the pop-up menu
+  * /modules: This directory contains UI components that only exist in the right-hand column, known as Modules
 * /hooks: This directory contains custom hooks used in the UI code.
 
 ### README.md 
