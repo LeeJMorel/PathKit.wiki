@@ -31,3 +31,5 @@ This section provides information about the PathKit development team, including 
 **[User Manual for Downloading and Using the Software](https://github.com/LeeJMorel/PathKit/wiki/User-Manual)**
 
 For users who want to download and use PathKit, this section provides a comprehensive user manual. It includes step-by-step instructions on how to download, install, and set up PathKit on your system. Additionally, you'll find detailed information on how to use PathKit features, customize settings, and troubleshoot common issues. The user manual is designed to provide a user-friendly guide to help users make the most out of PathKit and enhance their GM experience.
+
+***
