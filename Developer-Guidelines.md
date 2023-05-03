@@ -61,10 +61,24 @@ The main documentation file that provides information about the project, its pur
 Provide clear instructions for how to use your project’s build system to build all system components.
 
 # How to test the software. 
-Provide clear instructions for how to run the system’s test cases. In some cases, the instructions may need to include information such as how to access data sources or how to interact with external systems. You may reference the user documentation (e.g., prerequisites) to avoid duplication.
+There are two main ways in which testing takes place: the frontend and the backend
+
+## Running frontend tests
+To run frontend tests, navigate to the PathKit subdirectory and run `npm run test`, which enters testing watch mode by default. It will run tests on any files that are edited. To run one pass of tests, run `npm run test run`
+
+## Running backend tests
+To run backend tests, navigate to the PathKit/src-tauri subdirectory and run `cargo test`, which will run one pass of all unit tests.
 
 # How to add new tests. 
-Are there any naming conventions/patterns to follow when naming test files? Is there a particular test harness to use?
+
+## Adding a frontend test
+To add a new test, first navigate to PathKit/tests/ and make a new file. Each test file should cover exactly one react component.
+The naming convention is as follows: Component.tsx => Component.test.tsx
+See PathKit/tests/Placeholder.test.tsx for a good template test file.
+For help with writing certain test behaviors, see the documentation for [react-testing-library](https://www.eternaldev.com/blog/testing-a-react-application-with-vitest/) and [vitest](https://testing-library.com/docs/queries/about)
+
+## Adding a backend test
+Rust unit tests are done in the same file they are testing. Declare a module at the bottom of the file named “tests” and add the `#[cfg(test)]` macro above the module. Inside, a new test can be defined with a function that has the `#[test]` macro above it. See [the Rust book’s testing guide](https://doc.rust-lang.org/book/ch11-00-testing.html) for more information about syntax
 
 # How to build a release of the software. 
 Describe any tasks that are not automated. For example, should a developer update a version number (in code and documentation) prior to invoking the build system? Are there any sanity checks a developer should perform after building a release?
