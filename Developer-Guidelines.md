@@ -66,7 +66,7 @@ To access the tests navigate to the test folder.
 The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
 
 # How to build the software. 
-Provide clear instructions for how to use your project’s build system to build all system components.
+Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type 'npm run tauri build', you can also create a testing interface with 'npm run tauri dev'.
 
 # How to test the software. 
 There are two main ways in which testing takes place: the frontend and the backend
