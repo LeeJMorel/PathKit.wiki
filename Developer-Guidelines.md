@@ -1,5 +1,4 @@
 # How to obtain the source code. 
-If your system uses multiple repositories or submodules, provide clear instructions for how to obtain all relevant sources.
 
 ### Step 1: Clone or Fork the Repository
 To begin, you need to clone or fork the repository that contains the code you want to work with. Here's how you can do it:
@@ -15,11 +14,11 @@ Once you have cloned or forked the repository, navigate to the PathKit folder wh
 3. Once you are inside the repository's directory, navigate to the PathKit folder using the cd command followed by the folder name: `cd PathKit`.
 
 ### Step 3: Run npm install
-Now that you are inside the PathKit folder, you can run `npm install` to install the dependencies required for the PathKit code. Here's how you can do it:
+Now that you are inside the PathKit folder which contains package.json, you can run `npm install` to install the dependencies required for the PathKit code. Here's how you can do it:
 
 1. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
 2. Run the `npm install` command to install the dependencies listed in the `package.json` file of the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH.
-3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
+3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
 4. Once the installation is finished, you should see a node_modules folder created in the PathKit folder, containing the installed dependencies.
 
 ### Step 4: Run npm build
