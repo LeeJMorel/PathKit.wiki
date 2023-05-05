@@ -58,8 +58,8 @@ This directory contains the entire front end of the application code, including 
 ### tauri-src
 To access the backend (model) navigate to the tauri-src folder. From here you will see the main instance of our database and rust container that makes our executable. You will also see these folders:
 
-*/icons: This directory contains the executable application icons
-*/src: This directory contains the main executable and database creation files.
+* /icons: This directory contains the executable application icons
+* /src: This directory contains the main executable and database creation files.
 
 ### tests
 To access the tests navigate to the test folder.
