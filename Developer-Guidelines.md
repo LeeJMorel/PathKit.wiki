@@ -41,8 +41,8 @@ This directory contains files related to GitHub configuration, such as issue tem
 ### docs
 This directory contains documentation-related files, including assets, organization markdown (ORG.md) file, and weekly reports of the development process.
 
-### PathKit
-This directory contains the entire Application code, including frontend components, assets, Tauri executable wrapper, backend database, and store hooks. To access the UI (view) code navigate to the src folder. From here you will see the main instance of our application, App.tsx. You will also see these folders:
+### src
+This directory contains the entire front end of the application code, including frontend components, assets, and store hooks. To access the UI (view) code navigate to the src folder. From here you will see the main instance of our application, App.tsx. You will also see these folders:
 
 * /assets: This directory contains assets specific to the UI, such as CSS files, images, etc.
 * /components: This directory contains UI components that make up our application.
@@ -55,11 +55,13 @@ This directory contains the entire Application code, including frontend componen
 * /hooks: This directory contains custom hooks used in the UI code.
 * /styles: This directory contains colors and color themes used in the UI scss code.
 
+### tauri-src
 To access the backend (model) navigate to the tauri-src folder. From here you will see the main instance of our database and rust container that makes our executable. You will also see these folders:
 
 */icons: This directory contains the executable application icons
 */src: This directory contains the main executable and database creation files.
 
+### tests
 To access the tests navigate to the test folder.
 
 ### README.md 
