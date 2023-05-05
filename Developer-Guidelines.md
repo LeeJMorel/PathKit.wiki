@@ -3,15 +3,14 @@
 ### Step 1: Clone or Fork the Repository
 To begin, you need to clone or fork the repository that contains the code you want to work with. Here's how you can do it:
 
-1. Open a web browser and navigate to the repository you want to clone or fork on a code hosting platform like GitHub, GitLab, or Bitbucket.
+1. Open a web browser and navigate to the [repository](https://github.com/LeeJMorel/PathKit) you want to clone or fork on GitHub.
 2. Click on the "Clone" or "Fork" button to create a local copy of the repository on your computer. Follow the instructions provided by the code hosting platform to clone or fork the repository using either HTTPS or SSH.
 
 ### Step 2: Navigate to the PathKit Folder
 Once you have cloned or forked the repository, navigate to the PathKit folder where the PathKit code and dependencies are located. Here's how you can do it:
 
 1. Open a command-line interface (CLI) or terminal window on your computer.
-2. Change the current directory to the location where you have cloned or forked the repository. For example, if you cloned the repository to your desktop, you can use the cd command to navigate to the desktop folder: `cd Desktop/repository-name` (replace "repository-name" with the actual name of the cloned or forked repository).
-3. Once you are inside the repository's directory, navigate to the PathKit folder using the cd command followed by the folder name: `cd PathKit`.
+2. Change the current directory to the location where you have cloned or forked the repository. For example, if you cloned the repository to your desktop, you can use the cd command to navigate to the desktop folder: `cd Desktop/PathKit'
 
 ### Step 3: Run npm install
 Now that you are inside the PathKit folder which contains package.json, you can run `npm install` to install the dependencies required for the PathKit code. Here's how you can do it:
@@ -32,7 +31,6 @@ With npm Installed we can now build our app, if you left the terminal open you c
 That's it! You have successfully cloned or forked a repository, run `npm install`, and run `npm run build` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running the UI application (`npm run dev`). Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
 
 # The directory structure. 
-What do the various directories (folders) contain, and where to find source files, tests, documentation, data files, etc.
 The project follows the following directory structure:
 
 ### .github 
