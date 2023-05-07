@@ -28,7 +28,7 @@ With npm Installed we can now build our app, if you left the terminal open you c
 3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
 4. Once the installation is finished, you should see a dist folder created in the PathKit folder, containing the installed build distribution.
 
-That's it! You have successfully cloned or forked a repository, run `npm install`, and run `npm run build` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running the UI application (`npm run dev`). Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
+That's it! You have successfully cloned or forked a repository, run `npm install`, and run `npm run build` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running UI application. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
 
 # The directory structure. 
 The project follows the following directory structure:
