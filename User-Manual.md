@@ -11,8 +11,6 @@ How to start up the system?
 You can assume that your user is familiar with your particular platform (e.g., use of a Web browser, desktop applications, or mobile applications). For missing functionality, your documentation should simply indicate that this functionality is work in progress.
 
 # How to report a bug. 
-This should include not just the mechanics (a pointer to your issue tracker), but also what information is needed. You can set up a bug-report template in your issue tracker, or you can reference a resource about how to write a good bug report. Here is an [example for bug reporting guidelines](https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines).
-
 Go to the [issues tab](https://github.com/LeeJMorel/PathKit/issues) on PathKit
 Select the green button to the upper right corner New Issue
 Select "Get Started" on the Bug Report
@@ -26,4 +24,4 @@ Fill out the Write section in the given format. It should include:
 - Any additional relevant information
 
 # Known bugs. 
-Known bugs or limitations should be documented in the bug tracker. A user testing the implemented use case(s) should not encounter trivial bugs (e.g., NPEs) or a large number of bugs that are unlisted in your bug tracker.
+You can view a list of known bugs by navigating to the [issues tracker](https://github.com/LeeJMorel/PathKit/issues?q=is%3Aopen+is%3Aissue+label%3Abug) and filtering content to the bugs label
