@@ -10,7 +10,7 @@ To begin, you need to clone or fork the repository that contains the code you wa
 Once you have cloned or forked the repository, navigate to the PathKit folder where the PathKit code and dependencies are located. Here's how you can do it:
 
 1. Open a command-line interface (CLI) or terminal window on your computer.
-2. Change the current directory to the location where you have cloned or forked the repository. For example, if you cloned the repository to your desktop, you can use the cd command to navigate to the desktop folder: `cd Desktop/PathKit'
+2. Change the current directory to the location where you have cloned or forked the repository. For example, if you cloned the repository to your desktop, you can use the cd command to navigate to the desktop folder: `cd Desktop/PathKit`
 
 ### Step 3: Run npm install
 Now that you are inside the PathKit folder which contains package.json, you can run `npm install` to install the dependencies required for the PathKit code. Here's how you can do it:
@@ -66,7 +66,7 @@ To access the tests navigate to the test folder.
 The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
 
 # How to build the software. 
-Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type 'npm run tauri build', you can also create a testing interface with 'npm run tauri dev'.
+Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`, you can also create a testing interface with `npm run tauri dev` for when you don't want to make a full execulatble release.
 
 # How to test the software. 
 There are two main ways in which testing takes place: the frontend and the backend
