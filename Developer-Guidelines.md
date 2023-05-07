@@ -16,7 +16,7 @@ Once you have cloned or forked the repository, navigate to the PathKit folder wh
 Now that you are inside the PathKit folder which contains package.json, you can run `npm install` to install the dependencies required for the PathKit code. Here's how you can do it:
 
 1. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
-2. Run the `npm install` command to install the dependencies listed in the `package.json` file of the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH.
+2. Run the `npm install` command to install the dependencies listed in the `package.json` file of the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH. It is also recommended to run `npm install` via command line rather than an IDE helper tool.
 3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
 4. Once the installation is finished, you should see a node_modules folder created in the PathKit folder, containing the installed dependencies.
 
@@ -66,7 +66,7 @@ To access the tests navigate to the test folder.
 The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
 
 # How to build the software. 
-Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`, you can also create a testing interface with `npm run tauri dev` for when you don't want to make a full execulatble release.
+Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
 # How to test the software. 
 There are two main ways in which testing takes place: the frontend and the backend
