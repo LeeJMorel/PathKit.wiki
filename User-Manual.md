@@ -1,5 +1,14 @@
 # Description. 
-What does the system do and why would a user want to use it.
+PathKit is an all-in-one virtual GM Screen for the TTRPG Pathfinder 2e. Our project aims to eliminate the need for multiple notebooks and applications by offering a one-stop-shop solution for all game data, including NPC backstories, encounters, and shop information.
+
+### Major Features
+* Physics based dice roller
+* GM customization options to all input
+* Create Exploration or Encounter modes
+* Add players/NPCS/Beasts/Shops
+* Integrated search engine
+* Notes Feature
+
 
 # How to install the software. 
 If your system has prerequisites (e.g., tools, libraries, emulators, third-party applications, etc.), your instructions should list all of them and indicate how to install and configure them. Make sure to indicate what specific version requirements these prerequisites must satisfy. If running the system requires the installation of, e.g., a virtual machine, a database, or an emulator, make sure to provide clear step-by-step instructions.
