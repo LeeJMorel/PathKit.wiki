@@ -69,7 +69,7 @@ The main documentation file that provides information about the project, its pur
 Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
 # How to test the software. 
-There are two main ways in which testing takes place: the frontend and the backend
+There are two main ways in which testing takes place: by running frontend tests and backend tests, as specified below.
 
 ## Running frontend tests
 To run frontend tests, navigate to the main directory and run `npm run test`, which enters testing watch mode by default. It will run tests on any files that are edited. To run one pass of tests, run `npm run test run`
