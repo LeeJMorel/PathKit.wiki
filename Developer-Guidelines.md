@@ -26,7 +26,7 @@ That's it! You have successfully cloned or forked a repository, and run `npm ins
 Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
 # How to build a release of the software. 
-This is done with a CLI pipeline using github actions. We have not yet completed it, you can find the documentation for that here: https://tauri.app/v1/guides/building/cross-platform
+This is done with a CLI pipeline using Github actions. Update the version control following [version guidelines](https://semver.org/) in both package.json and tauri.config.json. Save and merge this to the main branch. Then you can easily create a release under GitHub actions by selecting the [release pipeline](https://github.com/LeeJMorel/PathKit/actions/workflows/release.yml). This process may take a while.
 
 # The directory structure. 
 The project follows the following directory structure:
