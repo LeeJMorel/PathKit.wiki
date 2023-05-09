@@ -25,6 +25,9 @@ That's it! You have successfully cloned or forked a repository, and run `npm ins
 # How to build the software. 
 Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
+# How to build a release of the software. 
+This is done with a CLI pipeline using github actions. We have not yet completed it, you can find the documentation for that here: https://tauri.app/v1/guides/building/cross-platform
+
 # The directory structure. 
 The project follows the following directory structure:
 
@@ -79,6 +82,3 @@ For help with writing certain test behaviors, see the documentation for [react-t
 
 ## Adding a backend test
 Rust unit tests are done in the same file they are testing. Declare a module at the bottom of the file named “tests” and add the `#[cfg(test)]` macro above the module. Inside, a new test can be defined with a function that has the `#[test]` macro above it. See [the Rust book’s testing guide](https://doc.rust-lang.org/book/ch11-00-testing.html) for more information about syntax
-
-# How to build a release of the software. 
-This is done with a CLI pipeline using github actions. We have not yet completed it, you can find the documentation for that here: https://tauri.app/v1/guides/building/cross-platform
