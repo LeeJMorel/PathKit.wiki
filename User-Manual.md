@@ -11,10 +11,10 @@ PathKit is an all-in-one virtual GM Screen for the TTRPG Pathfinder 2e. Our proj
 
 
 # How to install the software. 
-If your system has prerequisites (e.g., tools, libraries, emulators, third-party applications, etc.), your instructions should list all of them and indicate how to install and configure them. Make sure to indicate what specific version requirements these prerequisites must satisfy. If running the system requires the installation of, e.g., a virtual machine, a database, or an emulator, make sure to provide clear step-by-step instructions.
+Visit our [releases page](https://github.com/LeeJMorel/PathKit/releases) to download and install the latest version of PathKit.
 
 # How to run the software. 
-How to start up the system?
+Once your PathKit application file is installed, just open the application and PathKit will launch with the initial layout displayed, ready to load a campaign or enter a new one.
 
 # How to use the software. 
 PathKit has a lot of features, as we know how much a GM needs to track, update, and maintain. While we built PathKit to make the information you need as easy to access as possible, the control is ultimately in your hands as you tell the story before you. All GMs get a few custom things stored under their campaign: plans (encounter or exploration), various entities (monsters, players, NPCs...), and notes. For each of these you can create new ones by using the create menu to the upper left of the header at anytime.
