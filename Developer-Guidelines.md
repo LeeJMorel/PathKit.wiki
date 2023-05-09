@@ -20,15 +20,10 @@ Now that you are inside the PathKit folder which contains package.json, you can 
 3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
 4. Once the installation is finished, you should see a node_modules folder created in the PathKit folder, containing the installed dependencies.
 
-### Step 4: Run npm build
-With npm Installed we can now build our app, if you left the terminal open you can easily continue to this next step by simply running `npm run build`
+That's it! You have successfully cloned or forked a repository, and run `npm install` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running UI application. If you would like to run PathKit locally beyond the source code for a UI interface follow the steps below to build a local dev copy. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
 
-1. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
-2. Run the `npm run build` command to install the dist file of the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH.
-3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
-4. Once the installation is finished, you should see a dist folder created in the PathKit folder, containing the installed build distribution.
-
-That's it! You have successfully cloned or forked a repository, run `npm install`, and run `npm run build` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running UI application. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
+# How to build the software. 
+Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
 # The directory structure. 
 The project follows the following directory structure:
@@ -65,9 +60,6 @@ To access the tests navigate to the test folder.
 ### README.md 
 The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
 
-# How to build the software. 
-Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
-
 # How to test the software. 
 There are two main ways in which testing takes place: by running frontend tests and backend tests, as specified below.
 
@@ -89,4 +81,4 @@ For help with writing certain test behaviors, see the documentation for [react-t
 Rust unit tests are done in the same file they are testing. Declare a module at the bottom of the file named “tests” and add the `#[cfg(test)]` macro above the module. Inside, a new test can be defined with a function that has the `#[test]` macro above it. See [the Rust book’s testing guide](https://doc.rust-lang.org/book/ch11-00-testing.html) for more information about syntax
 
 # How to build a release of the software. 
-Describe any tasks that are not automated. For example, should a developer update a version number (in code and documentation) prior to invoking the build system? Are there any sanity checks a developer should perform after building a release?
+This is done with a CLI pipeline using github actions. We have not yet completed it, you can find the documentation for that here: https://tauri.app/v1/guides/building/cross-platform
