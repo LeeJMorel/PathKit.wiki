@@ -15,6 +15,8 @@ Alternatively, visit our [releases page](https://github.com/LeeJMorel/PathKit/re
 
 If you are unfamiliar with the tabletop game Pathfinder we recommend also [downloading](https://github.com/LeeJMorel/PathKit/releases/download/tutorial/pathkit-campaign-PathKit.Tutorial.Demo.json) the tutorial campaign to walk you through how something like PathKit would work. 
 
+If you installed alpha release, you may need to also go through some debugging steps listed [here](https://github.com/LeeJMorel/PathKit/wiki/I-installed-Alpha-release-and-now-my-app-doesnt-work), as PathKit relies on your local storage to run. Our pre-release did not guarantee consistent storage into the final build, and the database went through significant changes.
+
 # How to run the software. 
 Once your PathKit application file is installed, just open the application and PathKit will launch with the initial layout displayed, ready to load a campaign or enter a new one.
 
