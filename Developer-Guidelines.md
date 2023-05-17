@@ -15,14 +15,26 @@ Once you have cloned or forked the repository, navigate to the PathKit folder wh
 ### Step 3: Run npm install
 Now that you are inside the PathKit folder which contains package.json, you can run `npm install` to install the dependencies required for the PathKit code. Here's how you can do it:
 
-1. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
-2. Run the `npm install` command to install the dependencies listed in the `package.json` file of the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH. It is also recommended to run `npm install` via command line rather than an IDE helper tool.
-3. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
-4. Once the installation is finished, you should see a node_modules folder created in the PathKit folder, containing the installed dependencies.
+1. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
+2. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
+3. Run the `npm install` command to install the dependencies listed in the `package.json` file of the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH. It is also recommended to run `npm install` via command line rather than an IDE helper tool.
+4. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
+5. Once the installation is finished, you should see a node_modules folder created in the PathKit folder, containing the installed dependencies.
 
-That's it! You have successfully cloned or forked a repository, and run `npm install` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running UI application. If you would like to run PathKit locally beyond the source code for a UI interface follow the steps below to build a local dev copy. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
+### Step 4: Run npm run build
+While you are inside the PathKit folder which contains package.json, you can run `npm build` to install the dependencies required for the PathKit code. Here's how you can do it:
+
+1. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
+2. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
+3. Run the `npm run build` command to install the distribution files listed in the PathKit code. This command will download and install the required dependencies from the npm registry. If this does not work, make sure you have installed the latest version of Node.js and added it to your PATH. It is also recommended to run `npm run build` via command line rather than an IDE helper tool.
+4. Wait for the installation to complete. You will see progress messages in the CLI or terminal window indicating the installation progress.
+5. Once the installation is finished, you should see a dist folder created in the PathKit folder, containing the installed distribution files.
+
+That's it! You have successfully cloned or forked a repository, and run `npm install` and `npm run build` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running UI application. If you would like to run PathKit locally beyond the source code for a UI interface follow the steps below to build a local dev copy. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
 
 # How to build the software. 
+If you installed alpha release, you may need to also go through some debugging steps listed [here](https://github.com/LeeJMorel/PathKit/wiki/I-installed-Alpha-release-and-now-my-app-doesnt-work), as PathKit relies on your local storage to run. Our pre-release did not guarantee consistent storage into the final build, and the database went through significant changes.
+
 Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
 # How to build a release of the software. 
