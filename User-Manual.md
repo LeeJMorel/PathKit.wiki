@@ -10,12 +10,15 @@ PathKit is an all-in-one virtual GM Screen for the TTRPG Pathfinder 2e. Our proj
 
 
 # How to install the software. 
-Visit our [releases page](https://github.com/LeeJMorel/PathKit/releases) to download and install the latest version of PathKit.
+We recommend visiting our website to install the latest version: https://pathkit2e.com/
+Alternatively, visit our [releases page](https://github.com/LeeJMorel/PathKit/releases) to download and install the latest version of PathKit.
 
 # How to run the software. 
 Once your PathKit application file is installed, just open the application and PathKit will launch with the initial layout displayed, ready to load a campaign or enter a new one.
 
 # How to use the software. 
+If you are unfamiliar with the tabletop game Pathfinder we recommend downloading the tutorial campaign to walk you through how something like PathKit would work. 
+
 PathKit has a lot of features, as we know how much a GM needs to track, update, and maintain. While we built PathKit to make the information you need as easy to access as possible, the control is ultimately in your hands as you tell the story before you. All GMs get a few custom things stored under their campaign: plans (encounter or exploration), various entities (monsters, players, NPCs...), and notes. For each of these you can create new ones by using the create menu to the upper left of the header at anytime.
 
 You can view any of these in your personal binder, found under the main menu to the upper right of the header at any time, or you can keep it handy as a module in your right panel view. From here you can edit or delete things as needed, keeping your campaign dynamic and able to change on the fly to move with your player's party.
@@ -26,7 +29,7 @@ We know that GM's need way more than just this custom information, that's why th
 
 Check out how to customize the module view so you can see the physics-based dice roller to help you along! You can select which modules you want to view at anytime in the menu under the View tab.
 
-We hope you enjoy PathKit and it help you play even more Pathfinder!
+We hope you enjoy PathKit and it helps you play even more Pathfinder!
 
 # How to report a bug. 
 Go to the [issues tab](https://github.com/LeeJMorel/PathKit/issues) on PathKit
