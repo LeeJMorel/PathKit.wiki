@@ -69,6 +69,9 @@ To access the backend (model) navigate to the tauri-src folder. From here you wi
 * /icons: This directory contains the executable application icons
 * /src: This directory contains the main executable and database creation files.
 
+### website
+To access the awesome website navigate to the website folder. Its a simple one page app to host our latest releases.
+
 ### tests
 To access the tests navigate to the test folder.
 
