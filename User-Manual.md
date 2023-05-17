@@ -13,12 +13,14 @@ PathKit is an all-in-one virtual GM Screen for the TTRPG Pathfinder 2e. Our proj
 We recommend visiting our website to install the latest version: https://pathkit2e.com/
 Alternatively, visit our [releases page](https://github.com/LeeJMorel/PathKit/releases) to download and install the latest version of PathKit.
 
+If you are unfamiliar with the tabletop game Pathfinder we recommend also [downloading](https://github.com/LeeJMorel/PathKit/releases/download/tutorial/pathkit-campaign-PathKit.Tutorial.Demo.json) the tutorial campaign to walk you through how something like PathKit would work. 
+
 # How to run the software. 
 Once your PathKit application file is installed, just open the application and PathKit will launch with the initial layout displayed, ready to load a campaign or enter a new one.
 
-# How to use the software. 
-If you are unfamiliar with the tabletop game Pathfinder we recommend downloading the tutorial campaign to walk you through how something like PathKit would work. 
+If you downloaded the tutorial, at launch select "import Campaign" and import the tutorial. A walkthrough will appear in the upper right to tell you a bit about how you might run a campaign.
 
+# How to use the software. 
 PathKit has a lot of features, as we know how much a GM needs to track, update, and maintain. While we built PathKit to make the information you need as easy to access as possible, the control is ultimately in your hands as you tell the story before you. All GMs get a few custom things stored under their campaign: plans (encounter or exploration), various entities (monsters, players, NPCs...), and notes. For each of these you can create new ones by using the create menu to the upper left of the header at anytime.
 
 You can view any of these in your personal binder, found under the main menu to the upper right of the header at any time, or you can keep it handy as a module in your right panel view. From here you can edit or delete things as needed, keeping your campaign dynamic and able to change on the fly to move with your player's party.
