@@ -52,6 +52,10 @@ At the top you will need to create a new tag which is named after the version re
 
 Select create new tag on publish for the tag you type in. Mark as latest release and select publish release.
 
+Once you have published the release, go back to the repro and navigate to website>src>hooks>useDownload.ts. Update the links used in the following convention:
+
+https://github.com/LeeJMorel/PathKit/releases/download/tag of latest release/if the type of download has a release number, update that as well to match.
+
 # The directory structure. 
 The project follows the following directory structure:
 
