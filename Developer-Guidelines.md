@@ -22,7 +22,7 @@ Now that you are inside the PathKit folder which contains package.json, you can 
 5. Once the installation is finished, you should see a node_modules folder created in the PathKit folder, containing the installed dependencies.
 
 ### Step 4: Run npm run build
-While you are inside the PathKit folder which contains package.json, you can run `npm build` to install the dependencies required for the PathKit code. Here's how you can do it:
+While you are inside the PathKit folder which contains package.json, you can run `npm run build` to install the dependencies required for the PathKit code. Here's how you can do it:
 
 1. If you do not have Node.js, you may need to install it to run npm: https://nodejs.org/en
 2. In the CLI or terminal window, make sure you are in the PathKit folder of the cloned or forked repository.
@@ -33,9 +33,9 @@ While you are inside the PathKit folder which contains package.json, you can run
 That's it! You have successfully cloned or forked a repository, and run `npm install` and `npm run build` under the PathKit folder to get the dependencies and distribution. You can now continue with other steps or tasks related to the codebase, such as building, testing, or running UI application. If you would like to run PathKit locally beyond the source code for a UI interface follow the steps below to build a local dev copy. Remember to always refer to the documentation provided by the repository or project for specific instructions and requirements.
 
 # How to build the software. 
-If you installed alpha release, you may need to also go through some debugging steps listed [here](https://github.com/LeeJMorel/PathKit/wiki/I-installed-Alpha-release-and-now-my-app-doesnt-work), as PathKit relies on your local storage to run. Our pre-release did not guarantee consistent storage into the final build, and the database went through significant changes.
-
 Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
+
+If you installed alpha release, you may need to also go through some debugging steps listed [here](https://github.com/LeeJMorel/PathKit/wiki/I-installed-Alpha-release-and-now-my-app-doesnt-work), as PathKit relies on your local storage to run. Our pre-release did not guarantee consistent storage into the final build, and the database went through significant changes.
 
 For security reasons we do not provide .env files for the search bar feature. You may consider connecting this to your private server instance, or reaching out to the PathKit team for changes to the server side information.
 
