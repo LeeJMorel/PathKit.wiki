@@ -8,6 +8,8 @@ PathKit is an all-in-one virtual GM Screen for the TTRPG Pathfinder 2e. Our proj
 * Integrated search engine
 * Notes Feature
 
+Beta release has everything running except the dice roller and search engine which has some bugs we needed to finalize first. We also managed to meet our stretch goal to import characters from Path builder.
+
 
 # How to install the software. 
 We recommend visiting our website to install the latest version: https://pathkit2e.com/
