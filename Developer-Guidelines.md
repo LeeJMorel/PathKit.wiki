@@ -37,6 +37,8 @@ If you installed alpha release, you may need to also go through some debugging s
 
 Tauri makes this easy for you! Before going forward to build the software you will need to get the dependencies for Tauri, which you can find here: https://tauri.app/v1/guides/getting-started/prerequisites. After that you can just navigate to you your command line under the main build folder and type `npm run tauri build`. This step should be done first to ensure a proper build with no issues, but once this is run once, your testing interface can be run with `npm run tauri dev`.
 
+For security reasons we do not provide .env files for the search bar feature. You may consider connecting this to your private server instance, or reaching out to the PathKit team for changes to the server side information.
+
 # How to build a release of the software. 
 This is done with a CLI pipeline using Github actions. Update the version control following [version guidelines](https://semver.org/) in both package.json and tauri.config.json. Save and merge this to the main branch. Then you can easily create a release under GitHub actions by selecting the [release pipeline](https://github.com/LeeJMorel/PathKit/actions/workflows/release.yml). This process may take a while.
 
