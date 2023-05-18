@@ -40,7 +40,17 @@ If you installed alpha release, you may need to also go through some debugging s
 For security reasons we do not provide .env files for the search bar feature. You may consider connecting this to your private server instance, or reaching out to the PathKit team for changes to the server side information.
 
 # How to build a release of the software. 
-This is done with a CLI pipeline using Github actions. Update the version control following [version guidelines](https://semver.org/) in both package.json, package-lock.json, Cargo.toml and tauri.config.json. Save and merge this to the main branch. Then you can easily create a release under GitHub actions by selecting the [release pipeline](https://github.com/LeeJMorel/PathKit/actions/workflows/release.yml). This process may take a while.
+This is done with a CLI pipeline using Github actions. 
+First you will need to manually update the version control following [version guidelines](https://semver.org/) in both package.json, package-lock.json, Cargo.toml and tauri.config.json. Save and merge this to the main branch. 
+
+Then you can easily create a release under GitHub actions by selecting the [release pipeline](https://github.com/LeeJMorel/PathKit/actions/workflows/release.yml). This process may take a while.
+
+This will create a draft of the release, which you can see under the [releases](https://github.com/LeeJMorel/PathKit/releases) page. Currently there is a bug which will create 2 drafts, one which logs our changes, and the other which holds our downloads. We will fix this soon! Go to the draft with downloads and select edit. 
+
+At the top you will need to create a new tag which is named after the version released:
+![image](https://github.com/LeeJMorel/PathKit/assets/46356258/6d41137a-233e-4523-970a-05c4cd186e6b)
+
+Select create new tag on publish for the tag you type in. Mark as latest release and select publish release.
 
 # The directory structure. 
 The project follows the following directory structure:
