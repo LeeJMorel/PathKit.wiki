@@ -15,6 +15,9 @@ Beta release has everything running except the dice roller and search engine whi
 We recommend visiting our website to install the latest version: https://pathkit2e.com/
 Alternatively, visit our [releases page](https://github.com/LeeJMorel/PathKit/releases) to download and install the latest version of PathKit.
 
+Keep in mine that PathKit is open-source software that is free to use. we do not have the funding to ensure that our software has signed security certificates through apple and windows. This is pretty typical for such projects, when you download you will have to bypass your computer's security flags:
+https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac
+
 If you are unfamiliar with the tabletop game Pathfinder we recommend also [downloading](https://github.com/LeeJMorel/PathKit/releases/download/tutorial/pathkit-campaign-PathKit.Tutorial.Demo.json) the tutorial campaign to walk you through how something like PathKit would work. 
 
 If you installed alpha release, you may need to also go through some debugging steps listed [here](https://github.com/LeeJMorel/PathKit/wiki/I-installed-Alpha-release-and-now-my-app-doesnt-work), as PathKit relies on your local storage to run. Our pre-release did not guarantee consistent storage into the final build, and the database went through significant changes.
