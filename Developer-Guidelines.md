@@ -98,10 +98,14 @@ The main documentation file that provides information about the project, its pur
 There are two main ways in which testing takes place: by running frontend tests and backend tests, as specified below.
 
 ## Running frontend tests
-To run frontend tests, navigate to the main directory and run `npm run test`, which enters testing watch mode by default. It will run tests on any files that are edited. To run one pass of tests, run `npm run test run`
+To run frontend tests, navigate to the main directory and run `npm run test`, which enters testing watch mode by default. It will run tests on any files that are edited. To run one pass of tests, run `npm run test run`. This is known to cause difficult test skipping issues, so we have a workaround to run `npm run test run -- -t e` if you want a full pass of the testing suite. 
 
-## Running backend tests
+If you want to run a subsection of all tests, change the "e" after the -t flag to a string which the test paths will be matched against.
+
+## Running "backend" tests
 To run backend tests, navigate to the src-tauri/ subdirectory and run `cargo test`, which will run one pass of all unit tests.
+
+**Note: there is currently no backend testing need, as the backend logic is hosted inside the frontend components through a wrapper plugin**. Yeah, that's confusing, but all the logic that needs to be tested should be tested in the frontend or relevant components. This information is kept here in case any rust components are contributed in the future
 
 # How to add new tests. 
 
