@@ -94,6 +94,15 @@ To access the tests navigate to the test folder.
 ### README.md 
 The main documentation file that provides information about the project, its purpose, usage instructions, and other relevant details.
 
+# Understanding the Front End structure
+New to React? See the official documentation on [props and components](https://react.dev/learn/passing-props-to-a-component) and [hooks](https://react.dev/reference/react) for guidance.
+
+Our forms capture user input and add it to our local store per the defined data structures in our use hooks. For example, to add a campaign, our CampaignMenu component (menus/CampaignMenu.tsx) renders a component NewCampaignForm (forms/NewCampaignForm.tsx), and this form refers to the prop of addCampaign which is defined in hooks/useCampaign.ts. It references the structure of campaign data defined in the PartialCampaign and ICampaign interfaces in api/database/model/campaign.ts. 
+
+This creates a newCampaign of type ICampaign. The newCampaign is passed to insertCampaign. Found in our Actions interface in useStore.tsx and defined in useStore export there, insertCampaign is an async function that defines a result as a call to insertRow.
+
+insertRow is found in api/database/database.ts, and takes parameterized fields table, the data to insert, and idKey to assemble our sqlite query which in this case enters our new campaign as a database row on the campaigns table, though the generalized nature of insertRow means it provides insert functionality to any valid table name and data provided to it.  
+
 # How to test the software. 
 There are two main ways in which testing takes place: by running frontend tests and backend tests, as specified below.
 
